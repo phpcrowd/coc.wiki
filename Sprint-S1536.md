@@ -2,6 +2,8 @@ Sprint S1536 since August 24th until September 6th
 
 Main Goal it's to upgrade Castle if you have a production efficiency over 66% and you can do it without upgrade Town Hall.
 
+Statistics details, [here](https://docs.google.com/a/corretge.cat/spreadsheets/d/1L8vmAEnubBtmnvDlo3SUT8VDorSs5uURgfkAQxRVSxE/edit?usp=sharing)
+
 This Sprint will not be *Up or Out*, but in future Sprints we will do it.
 
 ### Upgrade Gold production
