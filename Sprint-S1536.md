@@ -1,4 +1,4 @@
-Sprint S1536 since August 24th until September 6th
+Sprint [S1536](http://j.mp/php-s1536) since August 24th until September 6th
 
 Main Goal it's to upgrade Castle if you have a production efficiency over 66% and you can do it without upgrade Town Hall.
 
