@@ -1,21 +1,30 @@
 Sprint S1536 since August 24th until September 6th
 
-Goal is to upgrade Castle if you have a production efficiency over 66%
+Main Goal it's to upgrade Castle if you have a production efficiency over 66% and you can do it without upgrade Town Hall.
 
-Member|Town Hall|Castle|Gold Production Hour|Max Gold Prod By Level|efficiency|Castle Storage|No Town Hall|Cost|Upgrade Town Hall|Cost|-|GML1|GML2|GML3|GML4|GML5|GML6|GML7|GML8|GML9|GML10|GML11|GML12
-------|---------|------|--------------------|----------------------|----------|--------------|------------|----|-----------------|----|-|----|----|----|----|----|----|----|----|----|-----|-----|-----
-Martin|4|1|1.600|7.600|21,05%|90.000|2|100.000|-|-|-|-|-|1|-|1|-|-|-|-|-|-|
-jvt|5|2|2.600|11.000|23,64%|240.000|-|-|6|750.000|-|1|1|2|1|-|-|-|-|-|-|-|
-TheBossOfNokia|5|1|10.100|11.000|91,82%|90.000|2|100.000|-|-|-|-|-|-|-|-|1|-|-|4|-|-|
-warfear|5|1|5.000|11.000|45,45%|90.000|2|100.000|-|-|-|-|-|-|-|5|-|-|-|-|-|-|
-nonicat|6|2|11.600|12.500|92,80%|240.000|3|800.000|-|-|-|-|-|-|-|-|-|-|-|3|2|-|
-")-|6|1|11.400|12.500|91,20%|90.000|2|100.000|-|-|-|-|-|-|-|-|-|1|4|1|-|-|
-jacy|7|2|15.000|21.000|71,43%|240.000|3|800.000|-|-|-|-|-|-|-|-|-|-|-|-|6|-|
-gorka|7|2|11.600|21.000|55,24%|240.000|3|800.000|-|-|-|-|-|-|-|-|-|4|-|1|-|1|
-bayu_santoss|7|3|10.700|21.000|50,95%|480.000|-|-|8|2.000.000|-|-|-|-|-|-|-|-|2|2|1|-|
-mr4eshir|8|3|18.000|21.000|85,71%|480.000|4|1.800.000|-|-|-|-|-|-|-|-|-|-|-|-|-|6|
-kirilenko|7|3|18.000|21.000|85,71%|480.000|-|-|8|2.000.000|-|-|-|-|-|-|-|-|-|-|-|6|
-Dat nauci|8|3|19.000|21.000|90,48%|480.000|4|1.800.000|-|-|-|-|-|-|-|-|-|-|-|-|-|4|2
-costey|8|3|17.500|21.000|83,33%|480.000|4|1.800.000|-|-|-|-|-|-|-|-|-|-|-|-|2|3|1
-María|8|4|21.000|21.000|100,00%|840.000|-|-|9|3.000.000|-|-|-|-|-|-|-|-|-|-|-|-|6
-Free Catalonia|10|6|21.000|21.000|100,00%|1.800.000|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|6
+This Sprint will not be *Up or Out*, but in a future will be.
+
+### Upgrade Gold production
+* Martin
+* jvt
+* warfear
+* gorka
+* bayu_santoss
+* kirilenko
+
+### Upgrade Castle mandatory
+* TheBossOfNokia
+* ")-
+
+### Upgrade Castle recommendation to get more troops
+* nonicat
+* yacy
+
+### Upgrade Castle recommendation to have more war storage
+* mr4eshir
+* Dat nauci
+* Costey
+
+### Nothing to do, yet
+* Maria
+* Free Catalonia
