@@ -2,6 +2,8 @@ Sprint [S1536](http://j.mp/php-s1536) since August 24th until September 6th
 
 Main Goal it's to upgrade Castle if you have a production efficiency over 66% and you can do it without upgrade Town Hall.
 
+To get enough resources to upgrade goals, the rules about donation ratios will not apply. But you MUST request troops before any attack, just to be more efficient and done goals successfully. Strong members should help ;-)
+
 Statistics details, [here](https://docs.google.com/a/corretge.cat/spreadsheets/d/1L8vmAEnubBtmnvDlo3SUT8VDorSs5uURgfkAQxRVSxE/edit?usp=sharing)
 
 This Sprint will not be *Up or Out*, but in future Sprints we will do it.
