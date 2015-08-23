@@ -6,7 +6,7 @@ To get enough resources to upgrade goals, the rules about donation ratios will n
 
 Statistics details, [here](https://docs.google.com/a/corretge.cat/spreadsheets/d/1L8vmAEnubBtmnvDlo3SUT8VDorSs5uURgfkAQxRVSxE/edit?usp=sharing)
 
-This Sprint will not be *Up or Out*, but in future Sprints we will do it.
+This Sprint will not be [*Up or Out*](https://en.wikipedia.org/wiki/Up_or_out), but in future Sprints we will do it.
 
 ### Upgrade Gold production
 * Martin
